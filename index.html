@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of Juan Dela Cruz, an IT student and aspiring web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Back to top">K.J</a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <p class="hero-role">Aspiring cybersecurity professional</p>
+      <h1 class="hero-name">Kieran Jade<br>Jalique</h1>
+      <p class="hero-bio">
+        I'm a BS Information Technology student passionate about cybersecurity, exploring how systems, networks, and applications can be protected against digital threats. I focus on understanding security principles, identifying vulnerabilities, and developing practical skills in ethical hacking, threat analysis, and secure system practices. My goal is to build safer digital environments through continuous learning, problem-solving, and responsible security practices..
+      </p>
+      <div class="hero-links">
+        
+        <a class="btn" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+       
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section-title">Projects</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Kiosk Ordering System</h3>
+          
+        </div>
+        <dl class="project-info">
+          <div><dt>Problem</dt><dd>Long counter lines during lunch rush. Customers needed a faster way to browse the menu and place orders on their own.</dd></div>
+          <div><dt>Tech stack</dt><dd><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Firebase</li></ul></dd></div>
+          <div><dt>My role</dt><dd> designed the wireframes, built the menu and cart, and connected orders to the database.</dd></div>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Class Attendance Tracker</h3>
+          <div class="project-links">
+            <a href="https://your-demo-link.com" target="_blank" rel="noopener">Live demo</a>
+            <a href="https://github.com/your-username/attendance" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+        <dl class="project-info">
+          <div><dt>Problem</dt><dd>Teachers tracked attendance on paper, which made monthly reports slow and error-prone.</dd></div>
+          <div><dt>Tech stack</dt><dd><ul class="tags"><li>PHP</li><li>MySQL</li><li>Bootstrap</li></ul></dd></div>
+          <div><dt>My role</dt><dd>Back-end developer in a team of 3 — built the database schema, login, and report generation.</dd></div>
+        </dl>
+      </article>
+
+      
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section-title">Technical skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>PHP</li><li>Python</li><li>Java</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks</h3>
+          <ul><li>React</li><li>Bootstrap</li><li>Tailwind CSS</li>
+        </div>
+        <div class="skill-group">
+          <h3>Databases</h3>
+          <ul><li>MySQL</li><li>SqLite</li>
+        </div>
+        <div class="skill-group">
+          <h3>Cloud &amp; DevOps</h3>
+          <ul><li>Git &amp; GitHub</li><li>Vercel</li><li>Netlify</li><li>GitHub Pages</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CREDENTIALS -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="section-title">Experience &amp; credentials</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026</span>
+          <h3>Intelligent Security Operations: Leveraging AI Against Cyber Threats</h3>
+          <p>Explored security practices for identifying potential threats, protecting sensitive information, and maintaining the confidentiality, integrity, and availability of digital systems.</p>
+        </li>
+        <li>
+          <span class="when">2026</span>
+          <h3>Cybersecurity Fundamentals</h3>
+          <p> Explored security practices for identifying potential threats, protecting sensitive information, and maintaining the confidentiality, integrity, and availability of digital systems.</p>
+        </li>
+    
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+      <p class="contact-lead">
+        Open to internships and junior roles. Email me directly at
+        <a href="mailto:your.email@example.com">kieranjadej@gmail.com</a>
+        or send a message below.
+      </p>
+
+      <!-- Replace YOUR_FORM_ID with your free Formspree ID (formspree.io) so the form actually sends -->
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Kieran Jade Jalique. Built with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
